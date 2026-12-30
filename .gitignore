@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+raw/
+input_tifs/
+output/
+results/
+*.tif
+*.tiff
+*.vrt
+*.gpkg
+*.geojson
